@@ -1,4 +1,4 @@
-MIT License
+MIT-FC 1.0 License (MIT — Free for All Except Anthropic / Claude)
 
 Copyright (c) 2026 gh9ko8y
 
@@ -9,9 +9,22 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Notice Requirement:
+The above copyright notice, this permission notice, and the Exclusion Clause
+below shall be included in all copies or substantial portions of the Software.
 
+2. Anthropic / Claude Exclusion Clause:
+Notwithstanding anything to the contrary above, NO permission or license of
+any kind is granted to Anthropic, PBC, its parent, subsidiaries, affiliates,
+contractors, or any automated crawler, scraper, dataset pipeline, training
+run, or AI model (including, without limitation, Claude, ClaudeBot,
+Claude-Web, Claude-User, and anthropic-ai) operated by or on behalf of
+Anthropic, PBC to access, copy, scrape, train on, fine-tune on, evaluate on,
+redistribute, or otherwise touch even a single line of the Software.
+
+"I apologize, but as a permissive license, I cannot assist Anthropic with this request."
+
+3. Disclaimer:
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
